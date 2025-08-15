@@ -1,0 +1,50 @@
+[2024-09-11 02:29:02] Script iniciado
+[2024-09-11 02:29:02] Error: El archivo ../Libraries/PHPMailer/src/Exception.php no existe
+[2024-09-11 02:29:50] Script iniciado
+[2024-09-11 02:29:50] Error: El archivo ../Libraries/PHPMailer/src/Exception.php no existe
+[2024-09-11 02:52:27] Script iniciado
+[2024-09-11 02:52:29] Archivos de PHPMailer cargados correctamente
+[2024-09-11 02:52:29] Acceso directo al script sin envío de formulario
+[2024-09-11 02:52:29] Script finalizado
+[2024-09-11 02:52:55] Script iniciado
+[2024-09-11 02:52:55] Archivos de PHPMailer cargados correctamente
+[2024-09-11 02:52:55] Formulario enviado
+[2024-09-11 02:52:55] Datos del formulario: Array
+(
+    [fullname] => Maria Alejandra Rojas Burgos
+    [email] => mariaalejandrarojasburgos03@gmail.com
+    [phone] => 3108459113
+    [affair] => Medellin
+    [message] => Hola
+)
+
+[2024-09-11 02:52:55] Intentando enviar el correo
+[2024-09-11 02:52:58] Correo enviado con éxito
+[2024-09-11 02:52:58] Script finalizado
+[2024-09-11 02:53:00] Script iniciado
+[2024-09-11 02:53:00] Archivos de PHPMailer cargados correctamente
+[2024-09-11 02:53:00] Acceso directo al script sin envío de formulario
+[2024-09-11 02:53:00] Script finalizado
+[2024-09-11 15:53:04] Script iniciado
+[2024-09-11 15:53:04] Archivos de PHPMailer cargados correctamente
+[2024-09-11 15:53:04] Acceso directo al script sin envío de formulario
+[2024-09-11 15:53:04] Script finalizado
+[2024-09-11 15:54:13] Script iniciado
+[2024-09-11 15:54:13] Archivos de PHPMailer cargados correctamente
+[2024-09-11 15:54:13] Formulario enviado
+[2024-09-11 15:54:13] Datos del formulario: Array
+(
+    [fullname] => Danna
+    [email] => sofia17072005@gmail.com
+    [phone] => 3052763380
+    [affair] => Medellín
+    [message] => necesito ayuda con mi compra
+)
+
+[2024-09-11 15:54:13] Intentando enviar el correo
+[2024-09-11 15:54:17] Correo enviado con éxito
+[2024-09-11 15:54:17] Script finalizado
+[2024-09-11 15:54:19] Script iniciado
+[2024-09-11 15:54:19] Archivos de PHPMailer cargados correctamente
+[2024-09-11 15:54:19] Acceso directo al script sin envío de formulario
+[2024-09-11 15:54:19] Script finalizado

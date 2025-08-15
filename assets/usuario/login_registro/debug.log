@@ -1,0 +1,4 @@
+function debug_to_file($data) {
+    $output = date('Y-m-d H:i:s') . ': ' . print_r($data, true) . "\n";
+    file_put_contents('debug.log', $output, FILE_APPEND);
+}
